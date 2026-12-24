@@ -503,7 +503,13 @@ const phase1: Array<AdventureModuleProps> = [
             }
         ]
     }
-]
+];
+
+const phase2: Array<AdventureModuleProps> = [
+
+    // CONTENT GOES HERE
+
+];
 
 
 function AdventureModule({ date, day, visits }: AdventureModuleProps) {
@@ -576,6 +582,20 @@ function AdventurePage() {
                     Although this was my third trip to Iceland overall, this was the start of the Bónus adventures! I was in the country for 12 nights around Easter 2026. Here is how we got on:
                 </div>
                 {phase1.map((adv, i) => (
+                    <AdventureModule
+                        key={i}
+                        day={adv.day}
+                        date={adv.date}
+                        visits={adv.visits}
+                    />
+                ))}
+
+                <br /><br />
+                <div className="title">Phase 2</div>
+                <div className="text">
+                    My next trip to Iceland was for 11 nights around Christmas 2026 and into the new year. I am currently here in Iceland now, and will update this page when I have visited some new Bónus stores!!
+                </div>
+                {phase2.map((adv, i) => (
                     <AdventureModule
                         key={i}
                         day={adv.day}
