@@ -506,9 +506,56 @@ const phase1: Array<AdventureModuleProps> = [
 ];
 
 const phase2: Array<AdventureModuleProps> = [
-
-    // CONTENT GOES HERE
-
+    {
+        date: "26th December",
+        day: 9,
+        visits: [
+            {
+                title: "Whale Watching",
+                text: [
+                    <>
+                        I arrived in Iceland for my second trip a few days before Christmas, but we had a few down days over Christmas celebratng and relaxing. As a Chrismtas gift from Tómas's family,
+                        we got two tickets for whale watching for the 26th! Even though we didn't visit any new Bónus stores over these days, I thought I'd write about this anyway since it was exciting.
+                    </>,
+                    <>
+                        I was quite worried about seasickness on the boat (understandable after the trip to Vestmannaeyjar last time), so we took some seasickness medicine before leaving. I am not sure if it worked
+                        as I felt a bit sick half an hour in, but luckily the sea was very calm and the fresh air helped me recover and I was fine for the rest of the trip.
+                    </>,
+                    <>
+                        Sadly, we did not get much whale action. They have a small variety in the Reykjavík bay with some larger whales, killer whales, porpoises and dolphins! Our tour followed one whale for a while,
+                        a humpback whale (the biggest in the area) but it was swimming close to the coast so we could only see it from quite far away. Still though, at least we saw something!
+                    </>,
+                    <>
+                        Overall, I would recommend whale watching for anyone coming to Iceland (if you have the budget) as it's a fun experience to go out on the boat around the bay, even if you see limited whales.
+                        They have a pretty high success rate for at least seeing a whale. I'd recommend booking it close to t"he time so that you can hopefully get some calm weather and not worry about heavy rain/fog or
+                        bumpy seas. Also, it's good to raise money for stopping whale hunting in Iceland, which is still happening today.
+                    </>
+                ],
+                images: [ ["whale-v.mov", "Whale!"], ["whale-s", "Tómas and me in the boat"], ["whale-o1", "The sun above the sea"], ["whale-o2", "The boat we were on"], ["whale-o3", "Two other boats "] ]
+            }
+        ]
+    },
+    {
+        date: "27th December",
+        day: 10,
+        visits: [
+            {
+                title: "Tjarnavellir",
+                text: [
+                    <>
+                        Bónus Tjarnavellir was a store that was really out of the way compared to the others we had left in the capital region as it was really south-west in Hafnarfjörður whereas the others were very north-east.
+                        Luckily, Tómas's mum offered to drive us there since we needed to do shopping for dinner anyway, so it was not too bad to get to after all!
+                    </>,
+                    <>
+                        The Bónus itself was nothing remarkable; it was average-sized and had the standard layout, but it was nice to visit a new one on this trip nonetheless. As well as buying ingredients
+                        for dinner, I also bought some Bónus-brand biscuits. I have actually bought the Súkkulaðikex before from Bónus in Kringlan, but my work colleagues loved them so I bought some more.
+                        To make it a unique purchase, I also bought some Kremkex too. These are like Custard Creams in the UK and are pretty good value.
+                    </>
+                ],
+                images: [ ["tjarnavellir", "Bónus, Tjarnavellir"], ["tjarnavellir-s", ""], ["tjarnavellir-f", "Biscuits!"] ]
+            }
+        ]
+    }
 ];
 
 
@@ -542,17 +589,39 @@ function AdventureModule({ date, day, visits }: AdventureModuleProps) {
                             {v.images.map((img, i) => (
                                 <SwiperSlide>
                                     <div>
-                                        <a href={`/adventures/day${day}/${img[0]}.jpg`} target="_blank" rel="noopener noreferrer" className="image-container">
-                                            <img
-                                                key={i}
-                                                src={`/adventures/day${day}/${img[0]}.jpg`}
-                                                onLoad={(e) => {
-                                                    const el = e.currentTarget;
-                                                    if (el.naturalHeight > el.naturalWidth) {
-                                                        el.classList.add("portrait");
-                                                    }
-                                                }}/>
+                                        {img[0].slice(-4) === ".mov"
+                                            ? <>
+                                                <a href={`/adventures/day${day}/${img[0]}`} target="_blank" rel="noopener noreferrer" className="image-container">
+                                                    <video
+                                                        key={`vid-${img[0]}-${i}`}
+                                                        src={`/adventures/day${day}/${img[0]}`}
+                                                        onLoad={(e) => {
+                                                            const el = e.currentTarget;
+                                                            if (el.videoHeight > el.videoWidth) {
+                                                                el.classList.add("portrait");
+                                                            }
+                                                        }}
+                                                    />
+                                                      <svg width="48" height="48" viewBox="0 0 48 48" fill="none" className="play-icon">
+                                                        <circle cx="24" cy="24" r="23" className="play-outer" />
+                                                        <path d="M19 14L34 24L19 34V14Z" className="play-inner" />
+                                                    </svg>
+                                                </a>
+                                            </>
+
+                                            : <a href={`/adventures/day${day}/${img[0]}.jpg`} target="_blank" rel="noopener noreferrer" className="image-container">
+                                                <img
+                                                    key={`img-${img[0]}-${i}`}
+                                                    src={`/adventures/day${day}/${img[0]}.jpg`}
+                                                    onLoad={(e) => {
+                                                        const el = e.currentTarget;
+                                                        if (el.naturalHeight > el.naturalWidth) {
+                                                            el.classList.add("portrait");
+                                                        }
+                                                    }}
+                                                />
                                             </a>
+                                        }
                                     </div>
                                     {img[1] !== "" && <div className="caption">{img[1]}</div>}
                                 </SwiperSlide>
@@ -593,7 +662,7 @@ function AdventurePage() {
                 <br /><br />
                 <div className="title">Phase 2</div>
                 <div className="text">
-                    My next trip to Iceland was for 11 nights around Christmas 2026 and into the new year. I am currently here in Iceland now, and will update this page when I have visited some new Bónus stores!!
+                    My next trip to Iceland was for 11 nights around Christmas 2026 and into the new year. I am currently here in Iceland now, and will update this page when I have visited some more Bónus stores!!
                 </div>
                 {phase2.map((adv, i) => (
                     <AdventureModule

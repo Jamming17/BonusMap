@@ -78,6 +78,14 @@
     overflow: clip;
 }
 
+.text-image video {
+    width: 100%;
+    max-height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    overflow: clip;
+}
+
 .text-image img.portrait {
     width: 60%;
     height: 100%;
@@ -135,13 +143,25 @@
 }
 
 .swiper-button-next {
-  padding: 100px 0px 130px 0px;
-  top: 60%;
-  transform: translateY(-40%);
+    padding: 100px 0px 130px 0px;
+    top: 60%;
+    transform: translateY(-40%);
 }
 
 .swiper-button-prev {
-  padding: 100px 0px 130px 0px;
-  top: 60%;
-  transform: translateY(-40%);
+    padding: 100px 0px 130px 0px;
+    top: 60%;
+    transform: translateY(-40%);
+}
+
+.play-icon {
+    position: absolute;
+}
+
+.play-outer {
+    fill: var(--bonus-yellow);
+}
+
+.play-inner {
+    fill: var(--bonus-pink);
 }
