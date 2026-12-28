@@ -550,9 +550,70 @@ const phase2: Array<AdventureModuleProps> = [
                         The Bónus itself was nothing remarkable; it was average-sized and had the standard layout, but it was nice to visit a new one on this trip nonetheless. As well as buying ingredients
                         for dinner, I also bought some Bónus-brand biscuits. I have actually bought the Súkkulaðikex before from Bónus in Kringlan, but my work colleagues loved them so I bought some more.
                         To make it a unique purchase, I also bought some Kremkex too. These are like Custard Creams in the UK and are pretty good value.
+                    </>,
+                    <>
+                        I also thought I'd share with you this drink that I bought from Bónus, Smáratorg earlier in the trip. This is Malt og Appelsín which is basically Iceland's Christmas Drink. I explained
+                        previously that Appelsín is just an orange fizzy drink (a bit like Fanta) but this one has a much richer, almost alcoholic taste to it. It took a while but this drink really grew on me and 
+                        I like it a lot now!
                     </>
                 ],
-                images: [ ["tjarnavellir", "Bónus, Tjarnavellir"], ["tjarnavellir-s", ""], ["tjarnavellir-f", "Biscuits!"] ]
+                images: [ ["tjarnavellir", "Bónus, Tjarnavellir"], ["tjarnavellir-s", ""], ["tjarnavellir-f", "Biscuits!"], ["malt-og-appelsin", "Malt og Appelsín"] ]
+            }
+        ]
+    },
+    {
+        date: "28th December",
+        day: 11,
+        visits: [
+            {
+                title: "Skútuvogur",
+                text: [
+                    <>
+                        Today was the final Bónus trip around the capital region, at least until more stores open up. We started the day off with a very special store in Reykjavík: Skútuvogur.
+                        This was the first ever Bónus store to open its doors in 1989 thanks to the founders Jóhannes Jónsson and Jón Ásgeir Jóhannesson. The shop itself is pretty small inside but it
+                        has pretty much everything you would want.
+                    </>,
+                    <>
+                        From this shop I bought a new water bottle! I have one similar to this from Bónus already, though with a different design. The design on the bottle is really silly and these bottles
+                        are fantastic quality and good at keeping drinks hot or cold. I would recommend buying one if you see it, though merchandise seems to be a bit rare across the Bónus stores right now.
+                    </>,
+                    <>
+                        Also, just outside this shop was a Bónus lorry and I just had to take a picture to share here!
+                    </>
+                ],
+                images: [ ["skutuvogur", "Bónus, Skútuvogur"], ["skutuvogur-s", ""], ["skutuvogur-f", "My new water bottle"], ["skutuvogur-a", ""] ]
+            },
+            {
+                title: "Holtagarðar",
+                text: [
+                    <>
+                        This Bónus is in the middle of the Holtagarðar shopping centre which is pretty near the previous Bónus (walking distance). This one was a little tricky to get into as a pedestrian, but
+                        it was surprisingly huge for a Bónus in the middle of a shopping centre (the Kringlan one was tiny!).
+                    </>,
+                    <>
+                        In this Bónus, Tómas and I just bought some lunch. Their bakery is usually pretty decent, so I bought some croissants and kleinur (which I have talked about previously). Tómas was telling me
+                        that this area is not really touristy at all, so I am one of probably not many non-locals to visit this Bónus.
+                    </>
+                ],
+                images: [ ["holtagarðar", "Bónus, Holtagarðar"], ["holtagarðar-s", ""], ["holtagarðar-f", "Bakery treats"], ["holtagarðar-a", "Bónus nearby!"] ]
+            },
+            {
+                title: "Spöngin",
+                text: [
+                    <>
+                        This is the last and final Bónus for us to visit within the capital region, at least as of writing this blog! I have actually been by this shop previously but I never went in. This one was pretty
+                        big on the inside, but not much different to other stores other than its weird entrance. It was a bit hard to get a good picture of too, so don't mind the cars blocking the view of this shop.
+                    </>,
+                    <>
+                        From this shop I bought a can of Mix which is another great fizzy drink by Egils, the same people that make Appelsín. Unfortunately, I've found it's rare to find this drink refrigerated in stores,
+                        but I would recommend buying a can if you see it, it has a great tropical fruits taste.
+                    </>,
+                    <>
+                        So that's it! Well, that's it for Reykjavík and the surrounding area. There are still 10 more stores for Tómas and me to visit across Iceland, though progress will be a bit slower from now on increasing
+                        our total count, there will hopefully be a lot more to write about as we travel further affield for our Bónuses!
+                    </>
+                ],
+                images: [ ["spongin", "Bónus, Spöngin"], ["spongin-s", ""], ["spongin-f", "Mix (sugar free)"] ]
             }
         ]
     }
