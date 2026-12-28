@@ -527,7 +527,7 @@ const phase2: Array<AdventureModuleProps> = [
                     </>,
                     <>
                         Overall, I would recommend whale watching for anyone coming to Iceland (if you have the budget) as it's a fun experience to go out on the boat around the bay, even if you see limited whales.
-                        They have a pretty high success rate for at least seeing a whale. I'd recommend booking it close to t"he time so that you can hopefully get some calm weather and not worry about heavy rain/fog or
+                        They have a pretty high success rate for at least seeing a whale. I'd recommend booking it close to the time so that you can hopefully get some calm weather and not worry about heavy rain/fog or
                         bumpy seas. Also, it's good to raise money for stopping whale hunting in Iceland, which is still happening today.
                     </>
                 ],
@@ -543,7 +543,7 @@ const phase2: Array<AdventureModuleProps> = [
                 title: "Tjarnavellir",
                 text: [
                     <>
-                        Bónus Tjarnavellir was a store that was really out of the way compared to the others we had left in the capital region as it was really south-west in Hafnarfjörður whereas the others were very north-east.
+                        Compared with the others we had left in the capital region, Bónus in Tjarnavellir was really out of the way as it was really south-west in Hafnarfjörður whereas the others were very north-east.
                         Luckily, Tómas's mum offered to drive us there since we needed to do shopping for dinner anyway, so it was not too bad to get to after all!
                     </>,
                     <>
